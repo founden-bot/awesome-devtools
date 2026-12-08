@@ -142,6 +142,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Linear](https://linear.app/) - Issue tracking built for modern teams.
 * [Cron](https://cron.com/) - Next-gen calendar app for professionals.
 * [Alfred](https://www.alfredapp.com/) - Mac productivity app for quick actions.
+* [Slashtype](https://slashtype.co/?utm_source=github) - Native Swift macOS text expander with cloud sync across Macs, Homebrew Cask, and developer/Git/SQL snippet packs.
 * [Notion](https://www.notion.so/) - Workspace for notes, docs, and tasks.
 * [Loom](https://www.loom.com/) - Video messaging for work.
 * [Miro](https://miro.com/) - Online whiteboard for collaboration.
